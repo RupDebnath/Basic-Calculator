@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stylish Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+  <div class="calculator">
+    <!-- Display -->
+    <input type="text" id="display" disabled>
+
+    <!-- Buttons -->
+    <div class="buttons">
+
+      <!-- Row 1 -->
+      <button type="button" onclick="clearDisplay()">C</button>
+      <button type="button" onclick="deleteLast()">DEL</button>
+      <button type="button" onclick="append('√(')">√</button>
+      <button type="button" onclick="append('/')">÷</button>
+
+      <!-- Row 2 -->
+      <button type="button" onclick="append('7')">7</button>
+      <button type="button" onclick="append('8')">8</button>
+      <button type="button" onclick="append('9')">9</button>
+      <button type="button" onclick="append('*')">×</button>
+
+      <!-- Row 3 -->
+      <button type="button" onclick="append('4')">4</button>
+      <button type="button" onclick="append('5')">5</button>
+      <button type="button" onclick="append('6')">6</button>
+      <button type="button" onclick="append('-')">−</button>
+
+      <!-- Row 4 -->
+      <button type="button" onclick="append('1')">1</button>
+      <button type="button" onclick="append('2')">2</button>
+      <button type="button" onclick="append('3')">3</button>
+      <button type="button" onclick="append('+')">+</button>
+
+      <!-- Row 5 -->
+      <button type="button" onclick="append('0')">0</button>
+      <button type="button" onclick="append('(')">(</button>
+      <button type="button" onclick="append(')')">)</button>
+      <button type="button" onclick="append('.')">.</button>
+
+      <!-- Row 6 (Advanced) -->
+      <button type="button" onclick="append('^')">^</button>
+      <button type="button" onclick="append('log(')">log</button>
+      <button type="button" onclick="append('!')">!</button>
+      <button type="button" class="equal" onclick="calculate()">=</button>
+
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
